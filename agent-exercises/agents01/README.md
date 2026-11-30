@@ -48,7 +48,7 @@ Set only the variables needed by the example you are running:
 | `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` | Telegram examples. |
 | `SMTP_APP_PASSWORD` | The email tool example. |
 
-You can keep local values in an ignored `.env` file. Never commit the file or paste real credentials into notebook cells or outputs.
+Copy [`.env.example`](.env.example) to `.env` and fill in only the values needed by the example you are running. The populated `.env` file is ignored by Git; never commit it or paste real credentials into notebook cells or outputs.
 
 ## Before running
 
